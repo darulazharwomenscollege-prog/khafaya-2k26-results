@@ -140,7 +140,7 @@ if(lookupBlocks.length){
   }
   $('saveResultBtn').disabled=false;
 }
-let entries=[],seen=new Set();for(const b of blocks){const chest=b.querySelector('.e-chest').value.trim(),name=b.querySelector('.e-name').value.trim(),grade=b.querySelector('.e-grade').value||null,position=b.dataset.entryKind==='position'?Number(b.dataset.position):null;if(!chest&&!name&&!grade)continue;if(!/^\\d{3}$/.test(chest)||!b.dataset.participantId||!name){
+let entries=[],seen=new Set();for(const b of blocks){const chest=b.querySelector('.e-chest').value.trim(),name=b.querySelector('.e-name').value.trim(),grade=b.querySelector('.e-grade').value||null,position=b.dataset.entryKind==='position'?Number(b.dataset.position):null;if(!chest&&!name&&!grade)continue;if(!/^\d{3}$/.test(chest)||!b.dataset.participantId||!name){
   const lookupText=b.querySelector('.student-lookup')?.textContent?.trim()||'Student identity is not verified.';
   $('saveMessage').textContent='Cannot save this entry (chest '+(chest||'not entered')+'): '+lookupText+' Please correct this entry and try again.';
   return;
