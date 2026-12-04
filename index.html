@@ -89,7 +89,7 @@ const categories = {
 };
 const teams={ZAFRAN:"#9b285d",QURASAN:"#315b75",ASQALAN:"#b28a2e"};
 const teamNames={ZAFRAN:"ZA'FRAN",QURASAN:"QURASAN",ASQALAN:"ASQALAN"};
-const specialGeneralPrograms=new Set(["SONG AND SPEECH","ROLE PLAY","ISHQ MAJILIS","NEWS PAPER MAKING","COLLAGE","GROUP QUIZ","Q&H PAINTING","FACE TO FACE"]);
+const specialGeneralPrograms=new Set(["SONG AND SPEECH","MASHUP","ROLE PLAY","ISHQ MAJILIS","FACE TO FACE","NEWS PAPER MAKING","COLLAGE","GROUP QUIZ"]);
 const allPrograms=[];let pid=1;Object.entries(categories).forEach(([cat,c])=>{c.stage.forEach(n=>allPrograms.push({id:pid++,category_code:cat,programme_type:"Stage",name:n}));c.off.forEach(n=>allPrograms.push({id:pid++,category_code:cat,programme_type:"Off-stage",name:n}));});
 // New programme appended so existing programme IDs remain unchanged.
 allPrograms.push({id:68,category_code:"GENERAL",programme_type:"Stage",name:"FACE TO FACE"});
